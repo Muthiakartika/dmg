@@ -140,9 +140,19 @@
     margin-bottom: 30px;
   }
 
+  /* Phones: a short card with the badge on the left and a smaller image on the right,
+     instead of a tall box with the image pinned in the corner. */
   .features-content .inner-box {
-    padding: 25px 25px 190px;
+    padding: 25px;
+    min-height: 170px;
     margin-right: 0;
+    display: flex;
+    align-items: center;
+  }
+
+  .features-content .inner-box .wrap img {
+    width: auto;
+    height: 170px;
   }
 
   .features-content .inner-box .inner-box h3 {

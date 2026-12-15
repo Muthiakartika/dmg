@@ -111,4 +111,11 @@ export const services: Service[] = [
     text: "Foundation crack repair, waterproofing and reinforcement.",
     link: "/calgary/foundation-repair",
   },
+  {
+    id: "13",
+    icon: "/images/service/MasonryRepair.png",
+    title: "Foundation Parging",
+    text: "Cracked and peeling parging removed and replaced, with cement or acrylic finishes.",
+    link: "/calgary/parging",
+  },
 ];

@@ -149,9 +149,10 @@ export const servicePages = {
   },
   "/calgary/fireplace-installation/": {
     breadcrumb: "Fireplace Installation",
-    name: "Fireplace Installation in Calgary",
+    name: "Fireplace Installation and Repair in Calgary",
     serviceType: "Fireplace installation",
-    description: "Custom outdoor fireplaces and indoor fireplace installation in Calgary.",
+    description:
+      "Outdoor fireplaces built, indoor fireplaces refaced in stone, and masonry fireplace repair in Calgary.",
   },
   "/calgary/retaining-wall-construction/": {
     breadcrumb: "Retaining Wall Construction",
@@ -164,7 +165,14 @@ export const servicePages = {
     breadcrumb: "Foundation Repair",
     name: "Foundation Repair in Calgary",
     serviceType: "Foundation repair",
-    description: "Foundation repair in Calgary: crack injection, waterproofing and parging.",
+    description: "Foundation crack repair in Calgary: crack injection, exterior waterproofing and reinforcement.",
+  },
+  "/calgary/parging/": {
+    breadcrumb: "Foundation Parging",
+    name: "Foundation Parging in Calgary",
+    serviceType: "Parging",
+    description:
+      "Foundation parging repair in Calgary: failing parging removed, cracks repaired and new cement or acrylic parging applied.",
   },
   "/outdoor-kitchen-contractor/": {
     breadcrumb: "Outdoor Kitchen Contractor",

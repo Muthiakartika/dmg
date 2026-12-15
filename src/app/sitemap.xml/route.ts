@@ -47,6 +47,7 @@ const routes: {
   { path: "/calgary/retaining-wall-construction/", priority: 0.8, changeFrequency: "monthly" },
   { path: "/calgary/fireplace-installation/", priority: 0.8, changeFrequency: "monthly" },
   { path: "/calgary/foundation-repair/", priority: 0.8, changeFrequency: "monthly" },
+  { path: "/calgary/parging/", priority: 0.8, changeFrequency: "monthly" },
   { path: "/request-quote/", priority: 0.6, changeFrequency: "yearly" },
   { path: "/privacy-policy/", priority: 0.3, changeFrequency: "yearly" },
   { path: "/terms-conditions/", priority: 0.3, changeFrequency: "yearly" },

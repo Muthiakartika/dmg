@@ -2,6 +2,8 @@ import Navbar from "@/components/Layout/Navbar";
 import PageTitle from "@/components/Sections/PageTitle";
 import TermsConditionsContent from "@/components/Legal/TermsConditionsContent";
 import Footer from "@/components/Layout/Footer";
+import JsonLd from "@/components/UI/JsonLd";
+import { webPageSchema } from "@/lib/schema";
 import { buildMetadata } from "@/lib/seo";
 
 export const metadata = buildMetadata({
@@ -14,6 +16,8 @@ export const metadata = buildMetadata({
 export default function Page() {
   return (
     <>
+      <JsonLd data={webPageSchema({ path: "/terms-conditions/", name: "Terms & Conditions", type: "WebPage" })} />
+
       <Navbar />
 
       <PageTitle 

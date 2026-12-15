@@ -95,6 +95,25 @@ const chimneySections: ContentSection[] = [
     ],
   },
   {
+    heading: "Chimney Crown and Cap Repair",
+    blocks: [
+      { type: "p", text: "The crown and the cap are the top of the chimney's defence against water, and they're where most Calgary chimney leaks start. They're often confused, but they do different jobs:" },
+      {
+        type: "table",
+        head: ["", "Chimney crown", "Chimney cap"],
+        rows: [
+          ["What it is", "A concrete or mortar slab covering the top of the chimney around the flue", "A metal cover that sits over the flue opening"],
+          ["What it does", "Sheds water off the top of the masonry", "Keeps rain, snow, animals and debris out of the flue; may include a spark arrestor"],
+          ["How it fails", "Hairline cracks, then crumbling edges and gaps around the flue", "Rust, loose fasteners, bent or missing screen, blown off in wind"],
+          ["Usual repair", "Seal small cracks; replace a crumbling crown with a sloped, overhanging one", "Refasten or replace the cap, usually alongside crown work"],
+        ],
+      },
+      { type: "h3", title: "Why crowns crack", text: "Many crowns are a flat layer of ordinary mortar rather than a properly formed slab. Mortar shrinks and cracks, the flat top holds water, and each freeze-thaw cycle opens the cracks wider. A replacement crown should slope away from the flue, overhang the brick so water drips clear of the face, and leave a small gap around the flue so it can expand without cracking the crown." },
+      { type: "h3", title: "Signs your crown or cap needs attention", text: "Pieces of concrete on the roof or in the eavestrough, rust streaks down the brick, water in the firebox or stains on the ceiling near the chimney, and birds or debris in the flue. A pair of binoculars from the yard is often enough to spot a cracked crown or a missing cap." },
+      { type: "p", text: "If the fireplace or chimney is being rebuilt or replaced rather than repaired, see [fireplace installation](/calgary/fireplace-installation/)." },
+    ],
+  },
+  {
     heading: "Should You Repair or Rebuild Your Chimney?",
     blocks: [
       { type: "p", text: "Most chimneys can be repaired. A rebuild is worth considering when:" },

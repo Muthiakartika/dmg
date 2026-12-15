@@ -84,7 +84,7 @@ const jsonLd = {
       url: `${siteConfig.url}/`,
       name: siteConfig.name,
       publisher: { "@id": `${siteConfig.url}/#organization` },
-      inLanguage: "en-US",
+      inLanguage: siteConfig.language,
     },
   ],
 };

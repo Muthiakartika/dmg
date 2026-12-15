@@ -10,6 +10,8 @@ import Navbar from "@/components/Layout/Navbar";
 import FaqSection, { type FaqItem } from "@/components/Sections/FaqSection";
 import ProcessSteps, { type ProcessStep } from "@/components/Sections/ProcessSteps";
 import TextMarquee from "@/components/Sections/TextMarquee";
+import JsonLd from "@/components/UI/JsonLd";
+import { webPageSchema } from "@/lib/schema";
 import { buildMetadata } from "@/lib/seo";
 import { siteConfig } from "@/lib/site";
 
@@ -29,18 +31,11 @@ export const metadata = buildMetadata({
 // background, which Google does not count as a page image, so without this the
 // first <img> it found was the white-on-transparent navbar logo, and Search
 // Console showed the homepage with a blank thumbnail.
-const webPageSchema = {
-  "@context": "https://schema.org",
-  "@type": "WebPage",
-  "@id": `${siteConfig.url}/#webpage`,
-  url: `${siteConfig.url}/`,
-  isPartOf: { "@id": `${siteConfig.url}/#website` },
-  about: { "@id": `${siteConfig.url}/#organization` },
-  primaryImageOfPage: {
-    "@type": "ImageObject",
-    url: `${siteConfig.url}${siteConfig.ogImage}`,
-  },
-};
+const pageSchema = webPageSchema({
+  path: "/",
+  name: "Masonry Contractors Calgary – Brick & Stone – DMG Masonry",
+  image: siteConfig.ogImage,
+});
 
 const processSteps: ProcessStep[] = [
   {
@@ -117,10 +112,7 @@ const faqs: FaqItem[] = [
 export default function Home() {
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema) }}
-      />
+      <JsonLd data={pageSchema} />
 
       <Navbar variant="home" />
       <HeroBanner />

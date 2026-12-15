@@ -31,6 +31,26 @@ export const blogSeoOverrides: Record<string, BlogSeoOverride> = {
     description:
       "Older chimneys face unique problems that newer builds do not. Here is what to expect during an inspection and how a full masonry restoration typically works.",
   },
+  "chimney-crown-vs-chimney-cap-calgary": {
+    title: "Chimney Crown vs Chimney Cap: Repair Guide for Calgary",
+    description:
+      "What a chimney crown and cap each do, how they crack and fail in Calgary freeze-thaw weather, and when they need sealing, repair or replacement.",
+  },
+  "chimney-rebuild-or-repair-calgary": {
+    title: "Chimney Rebuild or Repair? How to Tell in Calgary",
+    description:
+      "When a chimney needs a partial or full rebuild instead of a repair, what a rebuild involves step by step, and the flashing and crown work that goes with it.",
+  },
+  "tuckpointing-repointing-calgary": {
+    title: "Tuckpointing & Repointing in Calgary: When You Need It",
+    description:
+      "How to tell when mortar joints need repointing, how the work is done, and why matching the mortar to older Calgary brick matters so much.",
+  },
+  "parging-repair-calgary": {
+    title: "Parging Repair in Calgary: Why Foundation Parging Fails",
+    description:
+      "Why foundation parging cracks and peels in Calgary, when it points to a bigger foundation problem, and how it's properly removed and re-parged.",
+  },
   "signs-of-foundation-masonry-failure-causes-solutions": {
     title: "Signs Your Foundation Masonry Needs Help Right Away",
     description:

@@ -10,8 +10,40 @@ import WhyChooseUs from "@/components/Services/WhyChooseUs";
 import FaqSection from "@/components/Sections/FaqSection";
 import MaterialsSection from "@/components/Services/MaterialsSection";
 import Link from "next/link";
+import type { ContentSection } from "@/components/Services/ContentSections";
 import { servicePageSchema } from "@/lib/schema";
 import { buildMetadata } from "@/lib/seo";
+
+// Restoration and stone repair sections, after the intro copy.
+const masonryRestorationSections: ContentSection[] = [
+  {
+    heading: "Masonry Restoration in Calgary",
+    blocks: [
+      { type: "p", text: "Repair fixes a damaged area. Restoration brings a whole wall, facade or structure back to sound condition, usually on an older building where the mortar, brick and details have worn over decades. It's a bigger job, and it's done in a set order so each step protects the next." },
+      {
+        type: "list",
+        items: [
+          "**Assess the whole wall:** map the cracks, failed joints, spalled units and water sources before any work starts.",
+          "**Fix the water first:** gutters, downspouts, flashing, sills and grading that send water into the masonry.",
+          "**Repoint:** rake out failed joints and repoint with mortar suited to the original brick or stone.",
+          "**Replace damaged units:** cut out spalled or cracked brick and stone and set matching pieces.",
+          "**Rebuild where needed:** take down and rebuild loose or bulging sections, parapets and chimney tops.",
+          "**Clean gently:** remove staining and efflorescence with methods that don't damage the brick face.",
+        ],
+      },
+      { type: "p", text: "Most restoration work in Calgary is on character homes in the older inner-city communities and on older commercial buildings. For homes built with soft brick and lime mortar, we match the mortar to the brick so the repair doesn't crack the original masonry. The [brick repair](/calgary/brick-repair/) page explains why that matters." },
+    ],
+  },
+  {
+    heading: "Stone Masonry Repair",
+    blocks: [
+      { type: "p", text: "Stone walls, foundations, steps and veneer fail differently from brick. Natural stone rarely wears out itself; the problems are usually open or eroded joints, stones that have loosened or shifted, and veneer that has lost its bond to the wall behind it." },
+      { type: "h3", title: "Natural stone walls and foundations", text: "We repoint stone joints with mortar that suits the stone, reset loose stones and rebuild sections that have moved. Fieldstone and rubble foundations on older homes need a softer mortar than modern block." },
+      { type: "h3", title: "Stone veneer repair", text: "Cracked, loose or falling [stone veneer](/calgary/stone-veneer/) usually points to water behind it or a missing weather barrier. We find out why before we reset or replace the stone, so it doesn't come loose again." },
+      { type: "h3", title: "Stone steps and landscape walls", text: "Loose treads, heaved steps and leaning garden walls are often a drainage or base problem. Taller walls that hold back soil are covered under [retaining wall repair and construction](/calgary/retaining-wall-construction/)." },
+    ],
+  },
+];
 
 // Data FAQ khusus untuk halaman Masonry Repair
 const masonryRepairFaqs = [
@@ -55,6 +87,20 @@ const masonryRepairFaqs = [
     question: "How do I choose a reliable masonry restoration company?",
     answers: [
       "Look for one that inspects before quoting, explains the cause of the damage, gives a clear quote listing what's included, shows photos of similar repairs and has reviews from local customers. Be wary of anyone who wants to patch over cracks without finding out why they opened.",
+    ],
+  },
+  {
+    uuid: "faq-repair-7",
+    question: "What's the difference between masonry repair and masonry restoration?",
+    answers: [
+      "Repair fixes a specific problem, such as a few spalled bricks, a cracked section or worn joints in one area. Restoration brings a whole wall or building back to sound condition: fixing the water sources, repointing, replacing damaged units, rebuilding loose sections and cleaning, in that order. Older homes and commercial buildings often need restoration rather than a series of patches.",
+    ],
+  },
+  {
+    uuid: "faq-repair-8",
+    question: "Can old stone foundations be repaired?",
+    answers: [
+      "Yes. Most stone and rubble foundations can be repointed and have loose stones reset, as long as the foundation hasn't moved significantly. They need a softer mortar than modern block, and the outside is often parged to protect it. Cracks that keep growing or walls that bow inward need a [foundation assessment](/calgary/foundation-repair/) first.",
     ],
   },
 ];
@@ -160,6 +206,7 @@ export default function Page() {
           "The work depends on the damage. It might be a few bricks cut out and replaced, a section of mortar raked out and repointed, or a full restoration of a wall. We work on both brick and stone. For chimneys, see our [chimney repair service](/calgary/chimney-repair/).",
           "We match the new brick, the mortar colour and the joint finish to what's already there, so the repair blends in instead of standing out. We do this for homes and commercial buildings across Calgary and Alberta."
         ]}
+        sections={masonryRestorationSections}
       />
 
       <ProcessSteps

@@ -7,6 +7,7 @@ import Footer from "@/components/Layout/Footer";
 import Navbar from "@/components/Layout/Navbar";
 import JsonLd from "@/components/UI/JsonLd";
 import { getPublishedBlogBySlug, getPublishedBlogs } from "@/lib/cmsBlogs";
+import { blogFaqSchema, blogFaqs, blogPostingSchema } from "@/lib/blogSchema";
 import { getBlogSeoOverride } from "@/lib/blogSeo";
 import { breadcrumbSchema } from "@/lib/schema";
 import { buildMetadata } from "@/lib/seo";
@@ -47,15 +48,20 @@ export default async function BlogDetailsPage({ params }: BlogDetailsPageProps) 
   const currentIndex = posts.findIndex((item) => item.slug === post.slug);
   const previousPost = posts[currentIndex - 1];
   const nextPost = posts[currentIndex + 1];
+  const faqs = blogFaqs(post.contentHtml);
 
   return (
     <>
       <JsonLd
-        data={breadcrumbSchema([
-          { name: "Home", path: "/" },
-          { name: "Blogs", path: "/blogs/" },
-          { name: post.title, path: `/blogs/${post.slug}/` },
-        ])}
+        data={[
+          breadcrumbSchema([
+            { name: "Home", path: "/" },
+            { name: "Blogs", path: "/blogs/" },
+            { name: post.title, path: `/blogs/${post.slug}/` },
+          ]),
+          blogPostingSchema(post),
+          ...(faqs.length > 0 ? [blogFaqSchema(faqs)] : []),
+        ]}
       />
 
       <Navbar />

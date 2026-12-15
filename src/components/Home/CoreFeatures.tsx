@@ -16,7 +16,7 @@ const features = [
   "Practical layouts, clean finish",
 ];
 
-/** "Form & Function" block with the 35+ years badge. */
+/** "Form & Function" block with the 35+ years in the trade badge. */
 export default function CoreFeatures() {
   return (
     <div className="features-area ptb-100">
@@ -34,7 +34,7 @@ export default function CoreFeatures() {
                     <div className="title">
                       <div className="counter">35+</div>
                       <span>
-                        YEARS OF <b>EXPERIENCE</b>
+                        YEARS IN <b>THE TRADE</b>
                       </span>
                     </div>
                     <div className="wrap">

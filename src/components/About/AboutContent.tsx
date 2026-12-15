@@ -46,8 +46,8 @@ export default function AboutContent() {
             <div className="col-lg-6 col-md-12">
               <div className="about-three-left-content">
                 <p className="mb-0">
-                  DMG Masonry is a Calgary masonry contractor with more than 35 years of
-                  experience. We repair brick and stone, and we build fireplaces, fire pits, pizza
+                  DMG Masonry is a Calgary masonry contractor backed by more than 35 years in
+                  the trade. We repair brick and stone, and we build fireplaces, fire pits, pizza
                   ovens, outdoor kitchens, patios and retaining walls for homes and commercial
                   properties.
                 </p>

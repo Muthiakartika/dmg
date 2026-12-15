@@ -182,7 +182,7 @@ const hardscapeSections: ContentSection[] = [
   {
     heading: "Drainage and Grading: The Part You Don't See",
     blocks: [
-      { type: "p", text: "Every patio, walkway and wall changes where water goes. Done well, hardscape moves rain and snowmelt away from the house and off the yard. Done badly, it sends water at the foundation, floods a low corner or heaves every spring." },
+      { type: "p", text: "Every patio, walkway and wall changes where water goes. Done well, hardscape moves rain and snowmelt away from the house and off the yard. Done badly, it sends water at the [foundation](/calgary/foundation-repair/), floods a low corner or heaves every spring." },
       { type: "list", items: [
         "Patios and walkways slope slightly away from the house.",
         "Retaining walls get drainage gravel and a drain pipe behind them.",

@@ -61,7 +61,7 @@ const fireplaceSections: ContentSection[] = [
         "**Freestanding stone fireplace:** a focal point at the end of a patio, with the chimney acting as a wind and privacy screen.",
         "**Fireplace with wood storage:** firewood niches built into the base on either side, finished in the same stone.",
         "**Corner fireplace:** angled into the corner of a patio, which saves space and faces the seating.",
-        "**Fireplace with an outdoor kitchen:** cooking and fire in one design. See [outdoor kitchens](/outdoor-kitchen-contractor/).",
+        "**Fireplace with an outdoor kitchen:** cooking and fire in one design, sometimes with a [pizza oven](/calgary/custom-pizza-oven/) built into the same masonry. See [outdoor kitchens](/outdoor-kitchen-contractor/).",
       ] },
       { type: "p", text: "Outdoor fireplaces in Calgary need a solid footing or properly built base, a firebrick firebox and a crown and cap that keep water out. That's what keeps them from cracking after a few winters." },
     ],
@@ -234,7 +234,7 @@ export default function Page() {
         title="Outdoor Fireplace Builders in Calgary: Design & Installation"
         description="DMG Masonry designs and builds fireplaces for homes and commercial properties in Calgary, indoors and out. A fireplace adds warmth and gives people somewhere to gather."
         paragraphs={[
-          "An outdoor fireplace lets you use your patio or backyard through more of the year. Indoors, a fireplace becomes a feature of the room. We build gas, electric and wood-burning fireplaces, with finishes chosen to suit traditional and contemporary interiors.",
+          "An outdoor fireplace lets you use your [patio](/patio-stone-installation/) or backyard through more of the year. Indoors, a fireplace becomes a feature of the room. We build gas, electric and wood-burning fireplaces, with finishes chosen to suit traditional and contemporary interiors.",
           "Before we build, we plan the layout, ventilation and finishing details so the fireplace suits the space and meets the practical requirements. We work in natural stone, [stone veneer](/calgary/stone-veneer/), brick and tile, whichever fits the style of your property.",
         ]}
         benefits={[

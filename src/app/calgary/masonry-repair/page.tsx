@@ -144,7 +144,7 @@ const masonryRepairFaqs = [
     uuid: "faq-repair-8",
     question: "Can old stone foundations be repaired?",
     answers: [
-      "Yes. Most stone and rubble foundations can be repointed and have loose stones reset, as long as the foundation hasn't moved significantly. They need a softer mortar than modern block, and the outside is often parged to protect it. Cracks that keep growing or walls that bow inward need a [foundation assessment](/calgary/foundation-repair/) first.",
+      "Yes. Most stone and rubble foundations can be repointed and have loose stones reset, as long as the foundation hasn't moved significantly. They need a softer mortar than modern block, and the outside is often protected with [parging](/calgary/parging/). Cracks that keep growing or walls that bow inward need a [foundation assessment](/calgary/foundation-repair/) first.",
     ],
   },
 ];

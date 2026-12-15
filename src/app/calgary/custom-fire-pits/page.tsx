@@ -54,7 +54,7 @@ const firePitsFaqs = [
     uuid: "faq-firepit-6",
     question: "Can a fire pit be integrated into an existing outdoor area?",
     answers: [
-      "Yes. A fire pit can be built into an existing patio, seating area or other hardscape. We plan the layout so it connects with what's already there.",
+      "Yes. A fire pit can be built into an existing patio, seating area or other [hardscape](/hardscape-contractor/). We plan the layout so it connects with what's already there.",
     ],
   },
   {

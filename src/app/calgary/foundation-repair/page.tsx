@@ -9,8 +9,29 @@ import ServiceGallery from "@/components/Services/ServiceGallery";
 import WhyChooseUs from "@/components/Services/WhyChooseUs";
 import FaqSection from "@/components/Sections/FaqSection";
 import MaterialsSection from "@/components/Services/MaterialsSection";
+import type { ContentSection } from "@/components/Services/ContentSections";
 import { servicePageSchema } from "@/lib/schema";
 import { buildMetadata } from "@/lib/seo";
+
+// Parging and above-grade sections, after the intro copy.
+const foundationSections: ContentSection[] = [
+  {
+    heading: "Foundation Parging in Calgary",
+    blocks: [
+      { type: "p", text: "Parging is the thin coat of cement-based mortar on the exposed part of a concrete or block foundation, between the ground and the siding. It protects the foundation surface from water and freeze-thaw, and gives it a finished look. In Calgary it's one of the first things to fail, because it sits right where snow, sprinklers and downspouts keep it wet." },
+      { type: "h3", title: "Signs your parging needs repair", text: "Cracks, hollow-sounding patches, pieces falling off, or bare concrete or block showing through. Peeling parging lets water reach the foundation surface, and each winter it loosens more." },
+      { type: "h3", title: "How we re-parge a foundation", text: "We remove loose and failing parging back to a sound surface, clean the wall, apply a bonding agent, and trowel on new parging in one or two coats, finished to match the rest of the house. Repairs are scheduled when temperatures are above freezing so the parging cures properly." },
+      { type: "h3", title: "Parging isn't a waterproofing fix", text: "New parging protects and tidies the surface, but it won't stop a crack that's leaking into the basement or a wall that's moving. Those need crack injection, exterior waterproofing or reinforcement first, then parging over the repaired wall." },
+    ],
+  },
+  {
+    heading: "When Foundation Problems Show Up in the Brick",
+    blocks: [
+      { type: "p", text: "Foundation movement often shows up first in the masonry above it: stair-step cracks in brick walls, gaps around window frames, or a brick chimney pulling away from the house. Repairing the brick without fixing what's moving underneath usually means the cracks come back. We check the foundation first, then repair the [brickwork](/calgary/brick-repair/) once the cause is dealt with." },
+      { type: "p", text: "Water is behind most foundation problems. Downspouts that empty against the wall, settled soil that slopes toward the house and failed [retaining walls](/calgary/retaining-wall-construction/) that send water back toward the building are all worth fixing at the same time as the foundation." },
+    ],
+  },
+];
 
 export const metadata = buildMetadata({
   title: "Foundation Repair Calgary – Cracks & Waterproofing – DMG",
@@ -159,6 +180,7 @@ export default function Page() {
           "Not sure what you're looking at? Our guide to the [signs of foundation masonry failure](/blogs/signs-of-foundation-masonry-failure-causes-solutions/) explains the common cracks and what they mean.",
           "We do foundation repair across Calgary and Alberta, for homes and commercial buildings.",
         ]}
+        sections={foundationSections}
       />
 
       <ProcessSteps

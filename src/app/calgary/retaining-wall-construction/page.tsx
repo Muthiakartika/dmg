@@ -210,7 +210,7 @@ export default function Page() {
         paragraphsHeading="What a Retaining Wall Does for Calgary Yards"
         paragraphs={[
           "A well-built retaining wall holds the soil in place. It reduces the erosion and water problems that can undermine a slope over time. We plan each wall so it does that job and looks right in your yard.",
-          "A wall can also give a yard shape. It can level off a garden bed, create a terrace, or separate one area of the yard from another.",
+          "A wall can also give a yard shape. It can level off a garden bed, create a terrace for a [stone patio](/patio-stone-installation/), or separate one area of the yard from another.",
         ]}
         benefits={[
           "Holds back soil",

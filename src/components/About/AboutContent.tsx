@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 
 import ArrowList from "@/components/UI/ArrowList";
 import MissionVision from "./MissionVision";
@@ -75,9 +76,12 @@ export default function AboutContent() {
                     Quality Masonry Work Built Through Experience, Planning, and Precision
                   </h2>
                   <p>
-                    We provide masonry for homes and commercial properties across Calgary: masonry
-                    repair, retaining walls, patio stone installation, stone veneer, outdoor
-                    kitchens, fireplaces, pizza ovens and custom hardscape.
+                    We provide masonry for homes and commercial properties across Calgary:{" "}
+                    <Link href="/calgary/masonry-repair/">masonry repair and restoration</Link>,{" "}
+                    <Link href="/calgary/chimney-repair/">chimney repair</Link>, retaining walls,
+                    patio stone installation, stone veneer,{" "}
+                    <Link href="/outdoor-kitchen-contractor/">outdoor kitchens</Link>, fireplaces,
+                    pizza ovens and custom hardscape.
                   </p>
                   <p>
                     We start by understanding your property, what you want and what&apos;s

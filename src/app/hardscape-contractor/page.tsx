@@ -9,6 +9,7 @@ import ServiceGallery from "@/components/Services/ServiceGallery";
 import WhyChooseUs from "@/components/Services/WhyChooseUs";
 import FaqSection from "@/components/Sections/FaqSection";
 import MaterialsSection from "@/components/Services/MaterialsSection";
+import type { ContentSection } from "@/components/Services/ContentSections";
 import { servicePageSchema } from "@/lib/schema";
 import { buildMetadata } from "@/lib/seo";
 
@@ -68,6 +69,20 @@ const hardscapeFaqs = [
     question: "How long does it take to build a retaining wall in Calgary?",
     answers: [
       "Most retaining walls in Calgary take one to a few weeks, depending on length, height and site conditions. We'll give you a more specific estimate once we've seen your property. See our [retaining wall construction](/calgary/retaining-wall-construction/) page for more.",
+    ],
+  },
+  {
+    uuid: "faq-hardscape-9",
+    question: "When is the best time for hardscaping in Calgary?",
+    answers: [
+      "From spring, once the ground thaws, to late fall before it freezes. The busiest months book up early, so planning and quoting over the winter is the best way to get a spring start.",
+    ],
+  },
+  {
+    uuid: "faq-hardscape-10",
+    question: "Do I need a permit for hardscaping in Calgary?",
+    answers: [
+      "Most patios and walkways don't need one. Retaining walls holding back 1.2 m or more, gas lines for fire features and kitchens, and roofed structures do. New grading also mustn't send water onto a neighbour's property. We'll tell you what your project needs before work starts.",
     ],
   },
 ];
@@ -147,10 +162,73 @@ const hardscapeOverviewItems = [
   }
 ];
 
+const hardscapeSections: ContentSection[] = [
+  {
+    heading: "Hardscaping Ideas for Calgary Yards",
+    blocks: [
+      { type: "h3", title: "Terraces on a sloped yard", text: "Low [retaining walls](/calgary/retaining-wall-construction/) turn a slope into level terraces for a patio, lawn or garden beds, and stop soil washing down toward the house." },
+      { type: "h3", title: "Walkways and steps", text: "A stone or paver path from the driveway, gate or back door, with wide, even steps where the grade changes. Built on the same base as a patio, so it doesn't heave." },
+      { type: "h3", title: "Seating walls", text: "A wall at seat height around a patio or fire pit gives permanent seating and defines the space without fencing it in." },
+      { type: "h3", title: "Fire and cooking features", text: "A [fire pit](/calgary/custom-fire-pits/), [outdoor fireplace](/calgary/fireplace-installation/) or [outdoor kitchen](/outdoor-kitchen-contractor/) finished in the same stone as the patio and walls." },
+      { type: "h3", title: "Low-maintenance front yards", text: "Natural stone, boulders and planting beds edged in stone instead of lawn: less watering and mowing, and it holds up to Calgary's dry summers." },
+    ],
+  },
+  {
+    heading: "Hardscaping vs Landscaping: Who Does What",
+    blocks: [
+      { type: "p", text: "Hardscaping is the built part of the yard: patios, walls, steps, walkways and fire features. Landscaping is the living part: lawn, trees, shrubs and beds. We build the hardscape, and we're happy to work with your landscaper or garden designer so the two fit together." },
+    ],
+  },
+  {
+    heading: "Drainage and Grading: The Part You Don't See",
+    blocks: [
+      { type: "p", text: "Every patio, walkway and wall changes where water goes. Done well, hardscape moves rain and snowmelt away from the house and off the yard. Done badly, it sends water at the foundation, floods a low corner or heaves every spring." },
+      { type: "list", items: [
+        "Patios and walkways slope slightly away from the house.",
+        "Retaining walls get drainage gravel and a drain pipe behind them.",
+        "Downspouts are extended or tied into drainage so they don't empty onto new paving.",
+        "Low spots get a swale, drain or dry creek bed rather than being paved over.",
+      ] },
+      { type: "p", text: "Calgary's freeze-thaw makes this more important than in milder cities: water left in the base freezes, expands and lifts the stone above it." },
+    ],
+  },
+  {
+    heading: "Walkways, Steps and Driveway Borders",
+    blocks: [
+      { type: "h3", title: "Walkways", text: "Pavers or natural flagstone on a compacted base, wide enough for two people side by side at the front entry and for a wheelbarrow or mower in the backyard." },
+      { type: "h3", title: "Steps", text: "Stone slab or block steps with consistent riser heights, so they're comfortable and safe in the dark and in snow. We build them into retaining walls where the grade changes." },
+      { type: "h3", title: "Driveway borders and apron", text: "A paver or stone border along a concrete driveway, or a paver apron at the street, adds curb appeal without replacing the whole driveway." },
+    ],
+  },
+  {
+    heading: "Planning a Backyard in Phases",
+    blocks: [
+      { type: "p", text: "A full backyard doesn't have to be built in one season. Building it in the right order avoids tearing up finished work later:" },
+      { type: "list", items: [
+        "**Phase 1: grading, drainage and retaining walls.** The structure everything else sits on. Run any gas lines, power and irrigation sleeves now, under future paving.",
+        "**Phase 2: patio and walkways.** The main living space and the routes to it.",
+        "**Phase 3: features.** A [fire pit](/calgary/custom-fire-pits/), [outdoor kitchen](/outdoor-kitchen-contractor/), [pizza oven](/calgary/custom-pizza-oven/) or seating walls, built on the bases you planned for in phase 1.",
+      ] },
+      { type: "p", text: "We draw up the whole plan at the start, so each phase fits the next even if they're a year or two apart." },
+    ],
+  },
+  {
+    heading: "Caring for Hardscape Through Calgary Winters",
+    blocks: [
+      { type: "list", items: [
+        "Use a plastic shovel blade or a snow blower set slightly above the surface, so you don't chip pavers or catch flagstone edges.",
+        "Go easy on de-icing salt, especially on natural stone and new concrete; sand or traction grit is gentler.",
+        "Top up joint sand every few years so pavers stay locked together and weeds stay out.",
+        "Keep downspouts and drains clear so meltwater doesn't pool and refreeze on the surface.",
+      ] },
+    ],
+  },
+];
+
 export const metadata = buildMetadata({
-  title: "Hardscape Contractor Calgary – Patios & Retaining Walls",
+  title: "Hardscaping Calgary – Patios, Walls & Walkways – DMG Masonry",
   description:
-    "Calgary hardscape contractor for stone patios, pavers and retaining walls. Request a quote or call 1-403-619-8727.",
+    "Hardscaping in Calgary: stone patios, pavers, retaining walls, walkways and steps from one hardscape contractor. Request a quote or call 1-403-619-8727.",
   path: "/hardscape-contractor/",
   image: "/images/services/service/hardscape_constructor/1.webp",
 });
@@ -188,6 +266,7 @@ export default function Page() {
           "From patios and retaining walls to walkways and outdoor kitchens, we build with practical methods and close attention to detail, so each feature fits the property.",
           "Done well, hardscape stays level, stable and tidy through Calgary's freeze-thaw winters.",
         ]}
+        sections={hardscapeSections}
       />
 
       <MaterialsSection

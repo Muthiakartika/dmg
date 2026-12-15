@@ -10,6 +10,7 @@ import WhyChooseUs from "@/components/Services/WhyChooseUs";
 import FaqSection from "@/components/Sections/FaqSection";
 import MaterialsSection from "@/components/Services/MaterialsSection";
 import { renderInline } from "@/lib/richText";
+import type { ContentSection } from "@/components/Services/ContentSections";
 import { servicePageSchema } from "@/lib/schema";
 import { buildMetadata } from "@/lib/seo";
 
@@ -78,6 +79,27 @@ const pizzaOvenFaqs = [
       "Both work well. Firebrick lines the inside of most ovens, and stone or brick is used on the outside. For the outside, the choice mostly comes down to style and how the oven fits your yard. We'll go through the options during planning.",
     ],
   },
+  {
+    uuid: "faq-pizza-oven-10",
+    question: "How hot does a wood-fired pizza oven get?",
+    answers: [
+      "A well-built wood-fired oven reaches around 400 °C (750 °F) or more on the floor and in the dome, hot enough to bake a Neapolitan-style pizza in a couple of minutes. It then holds lower, steady temperatures for hours for roasting and baking.",
+    ],
+  },
+  {
+    uuid: "faq-pizza-oven-11",
+    question: "How long does a masonry pizza oven take to heat up?",
+    answers: [
+      "Typically one to two hours with a good wood fire, depending on the oven's size and how well it's insulated. A well-insulated oven heats faster and stays hot much longer.",
+    ],
+  },
+  {
+    uuid: "faq-pizza-oven-12",
+    question: "Does a pizza oven need a chimney?",
+    answers: [
+      "A wood-fired oven needs a flue and chimney to draw smoke out of the doorway and away from the cook. A gas oven needs venting set by the burner maker. We build the chimney into the design so it looks part of the oven.",
+    ],
+  },
 ];
 
 // Section MATERIALS baru (lihat sheet "CUSTOM PIZZA OVEN" baris 10-19)
@@ -142,8 +164,50 @@ const pizzaOvenOverviewItems = [
   },
 ];
 
+const pizzaOvenSections: ContentSection[] = [
+  {
+    heading: "Dome or Barrel: Choosing a Pizza Oven Shape",
+    blocks: [
+      { type: "h3", title: "Dome ovens", text: "The classic round oven. The low, curved dome reflects heat evenly back onto the floor, so it reaches pizza temperatures quickly and bakes a pizza in a couple of minutes. It's the best choice if pizza is what you'll cook most." },
+      { type: "h3", title: "Barrel-vault ovens", text: "A longer, arched oven with a rectangular floor. It fits more trays and roasting pans, and holds an even, slightly lower heat for longer, so it suits bread, roasts and cooking for a crowd as well as pizza." },
+      { type: "p", text: "Either shape can be finished in brick, natural stone, [stone veneer](/calgary/stone-veneer/) or stucco, and built into an [outdoor kitchen](/outdoor-kitchen-contractor/) or as a standalone feature." },
+    ],
+  },
+  {
+    heading: "Wood-Fired or Gas Pizza Oven?",
+    blocks: [
+      { type: "table", head: ["", "Wood-fired", "Gas"], rows: [
+        ["Flavour and feel", "Smoky flavour, live flame", "Clean, consistent flame"],
+        ["Heat-up", "Longer; needs a fire built and fed", "Faster, with temperature control"],
+        ["Running it", "Firewood to buy and store, ash to clear", "Turn it on; little cleanup"],
+        ["Installation", "Needs a flue and chimney", "Needs a gas line, a gas permit and a licensed gas fitter"],
+      ] },
+      { type: "p", text: "Wood-fired is the traditional choice. Gas suits you if you'll use the oven often on weeknights; we build the masonry and a licensed gas fitter connects the burner." },
+    ],
+  },
+  {
+    heading: "How We Build a Masonry Pizza Oven",
+    blocks: [
+      { type: "list", items: [
+        "**Foundation and stand.** A reinforced concrete pad or footing and a block or brick stand, built to carry several tonnes without settling.",
+        "**Insulated hearth.** A layer of high-temperature insulation under the cooking floor, so heat goes into the food instead of down into the base.",
+        "**Firebrick floor and dome.** The cooking chamber is built in firebrick laid with refractory mortar, which takes repeated high heat without breaking down.",
+        "**Insulation over the dome.** A ceramic insulation blanket and insulating layer hold heat in the oven for hours and keep the outside cool enough to finish.",
+        "**Flue and chimney.** A flue at the front of the oven draws smoke out of the doorway and away from the cook.",
+        "**Weatherproof finish.** Brick, stone, stucco or a roofed enclosure that sheds water. Keeping moisture out of the insulation is what keeps an oven working through Calgary winters.",
+      ] },
+    ],
+  },
+  {
+    heading: "What You Can Cook in a Wood-Fired Oven",
+    blocks: [
+      { type: "p", text: "A masonry oven cooks in stages as it cools. At full heat, pizza and flatbreads cook in a couple of minutes. As the fire dies down, it's ideal for roast vegetables, chicken and fish, then bread. Overnight, the stored heat slow-cooks stews, beans and pulled pork. That range is the main reason people choose a masonry oven over a portable one." },
+    ],
+  },
+];
+
 export const metadata = buildMetadata({
-  title: "Outdoor Pizza Ovens Calgary – Custom Wood-Fired Builds – DMG",
+  title: "Outdoor Pizza Ovens Calgary – Custom Wood-Fired Ovens – DMG",
   description:
     "Custom wood-fired outdoor pizza ovens built in Calgary, for homes and commercial projects. Request a quote or call 1-403-619-8727.",
   path: "/calgary/custom-pizza-oven/",
@@ -178,6 +242,7 @@ export default function Page() {
           "Then comes the construction. We plan how heat moves through the oven and how each material handles sustained high temperatures, and build it layer by layer for a clean finish that holds up outdoors.",
           "Precision matters. A well-built oven heats evenly, stays stable and lasts.",
         ]}
+        sections={pizzaOvenSections}
       />
 
       <MaterialsSection

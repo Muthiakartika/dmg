@@ -11,6 +11,9 @@ import FaqSection, { type FaqItem } from "@/components/Sections/FaqSection";
 import ProcessSteps, { type ProcessStep } from "@/components/Sections/ProcessSteps";
 import TextMarquee from "@/components/Sections/TextMarquee";
 import JsonLd from "@/components/UI/JsonLd";
+import ArticleSections from "@/components/Services/ArticleSections";
+import type { ContentSection } from "@/components/Services/ContentSections";
+import { chimneyRepairAreas } from "@/lib/chimneyRepairAreas";
 import { webPageSchema } from "@/lib/schema";
 import { buildMetadata } from "@/lib/seo";
 import { siteConfig } from "@/lib/site";
@@ -21,9 +24,9 @@ import processImg3 from "../../public/images/main-banner/home/12.webp";
 import processImg4 from "../../public/images/main-banner/home/13.webp";
 
 export const metadata = buildMetadata({
-  title: "Masonry Contractors Calgary – Brick & Stone – DMG Masonry",
+  title: "Masonry Contractors Calgary – Stone Masons & Bricklayers – DMG",
   description:
-    "Calgary masonry contractors for brick and stone repair, restoration, fireplaces, fire pits and outdoor kitchens. Request a quote: 1-403-619-8727.",
+    "Calgary masonry contractors, stone masons and bricklayers: brick and stone repair, restoration, fireplaces, fire pits and outdoor kitchens. Request a quote: 1-403-619-8727.",
   path: "/",
 });
 
@@ -33,7 +36,7 @@ export const metadata = buildMetadata({
 // Console showed the homepage with a blank thumbnail.
 const pageSchema = webPageSchema({
   path: "/",
-  name: "Masonry Contractors Calgary – Brick & Stone – DMG Masonry",
+  name: "Masonry Contractors Calgary – Stone Masons & Bricklayers – DMG",
   image: siteConfig.ogImage,
 });
 
@@ -61,6 +64,36 @@ const processSteps: ProcessStep[] = [
     imageAlt: "Stacked-stone outdoor kitchen with a built-in oven and stone emblem",
     title: "Final Quality Review",
     text: "We check the finished work with you and clean up the site.",
+  },
+];
+
+const townLinks = chimneyRepairAreas
+  .map((area) => `[${area.name}](/calgary/chimney-repair/${area.slug}/)`)
+  .join(", ");
+
+const homeSections: ContentSection[] = [
+  {
+    heading: "Every Masonry Service, One Calgary Contractor",
+    blocks: [
+      { type: "h3", title: "Repair and restoration", text: "[Masonry repair](/calgary/masonry-repair/) and restoration, [brick repair](/calgary/brick-repair/) and repointing, [chimney repair](/calgary/chimney-repair/), [foundation crack repair](/calgary/foundation-repair/) and [foundation parging](/calgary/parging/)." },
+      { type: "h3", title: "Stone, fireplaces and fire features", text: "[Stone veneer](/calgary/stone-veneer/) for siding and feature walls, [fireplace installation and repair](/calgary/fireplace-installation/), [custom fire pits](/calgary/custom-fire-pits/) and wood-fired [pizza ovens](/calgary/custom-pizza-oven/)." },
+      { type: "h3", title: "Outdoor living and hardscape", text: "[Hardscaping](/hardscape-contractor/), [patio stones and pavers](/patio-stone-installation/), [retaining walls](/calgary/retaining-wall-construction/) and [outdoor kitchens](/outdoor-kitchen-contractor/)." },
+      { type: "p", text: "Because one crew handles brick, block and stone, a project that crosses trades, such as a retaining wall, patio and fire pit in matching stone, is planned and built as one job." },
+    ],
+  },
+  {
+    heading: "Calgary Stone Masons and Bricklayers",
+    blocks: [
+      { type: "p", text: "DMG Masonry is a team of stone masons and bricklayers working on homes and commercial buildings across Calgary. Much of our work is repair: matching the brick and mortar on older homes, rebuilding chimneys and fixing what water and freeze-thaw have done. The rest is new work, from stone veneer and fireplaces to full backyards." },
+      { type: "p", text: "Calgary is hard on masonry. Dozens of freeze-thaw cycles a year, chinooks that swing the temperature in a day, and spring meltwater all find their way into weak joints and poorly drained walls. We build and repair with that in mind: the right mortar for the brick, drainage behind walls and veneer, and crowns and caps that shed water." },
+    ],
+  },
+  {
+    heading: "Areas We Serve",
+    blocks: [
+      { type: "p", text: "We work across Calgary, in the NW, NE, SW and SE, and in nearby communities including Airdrie, Cochrane, Chestermere and Okotoks." },
+      { type: "p", text: `For chimney repair, we also travel to ${townLinks}.` },
+    ],
   },
 ];
 
@@ -120,6 +153,9 @@ export default function Home() {
       <WhatWeDo />
       <HomeOverview />
       <CoreFeatures />
+      <div className="pb-100">
+        <ArticleSections sections={homeSections} />
+      </div>
       <VideoSection />
       <TextMarquee />
       <ProcessSteps

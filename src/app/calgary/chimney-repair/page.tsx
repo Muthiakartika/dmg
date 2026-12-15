@@ -78,6 +78,20 @@ const chimneyRepairFaqs = [
       "A few small jobs are reasonable for a handy homeowner, such as clearing debris from the cap or sealing hairline cracks in the crown with a sealer made for chimney crowns. Most chimney repair isn't a DIY job. Repointing, replacing spalled brick and rebuilding a crown or the top courses mean working on a roof with heavy materials. Mortar that's harder than the old brick can also cause new damage. Problems inside the flue, such as a damaged liner, are a job for a WETT-certified chimney professional. If you're not sure what's wrong, an inspection will tell you what needs fixing now and what can wait.",
     ],
   },
+  {
+    uuid: "faq-chimney-10",
+    question: "How do I know if my chimney flashing is leaking?",
+    answers: [
+      "Water stains next to the chimney that show up after rain, and metal at the roof joint that's lifted, rusted or smeared with tar, point to flashing. A crown, cap or mortar leak can look similar, so we check each one before recommending a repair.",
+    ],
+  },
+  {
+    uuid: "faq-chimney-11",
+    question: "Can an old chimney be removed?",
+    answers: [
+      "Yes. A chimney that no longer vents anything can be taken down below the roofline and the roof patched over, or capped off and kept. We check that nothing still vents into it before any removal.",
+    ],
+  },
 ];
 
 // Extra sections of the article, after the intro copy.
@@ -151,6 +165,34 @@ const chimneySections: ContentSection[] = [
           "**Timing:** repairing early usually means a smaller job than waiting for another winter.",
         ],
       },
+    ],
+  },
+  {
+    heading: "Chimney Flashing: Leaks Where the Chimney Meets the Roof",
+    blocks: [
+      { type: "p", text: "Many chimney leaks aren't in the chimney at all. Flashing is the metal that seals the gap between the chimney and the roof, and when it lifts, rusts or its sealant fails, water runs down the outside of the chimney and into the attic or ceiling." },
+      { type: "list", items: [
+        "Water stains on the ceiling or wall beside the chimney, especially after rain rather than snow",
+        "Lifted, rusted or loose metal where the chimney meets the shingles",
+        "Sealant or roofing tar smeared over the joint, which is usually a sign of an earlier quick fix",
+      ] },
+      { type: "p", text: "Good flashing has a step flashing layer woven into the shingles and a counter-flashing cut into the mortar joints of the chimney, so it can't pull away. We repoint the joints the counter-flashing sits in and reset or replace it where needed; where the roofing itself needs work, we coordinate with your roofer." },
+    ],
+  },
+  {
+    heading: "Metal or Masonry Chimney Caps",
+    blocks: [
+      { type: "h3", title: "Metal flue caps", text: "A stainless steel or galvanised cap sits over each flue with a mesh screen and a rain hood. Stainless steel lasts much longer than galvanised, which rusts and streaks the brick. It's the most common choice and the easiest to replace." },
+      { type: "h3", title: "Full-width caps", text: "A metal cap that covers the whole top of the chimney, including the crown. It shelters the crown from rain and snow and suits chimneys with more than one flue." },
+      { type: "h3", title: "Masonry caps", text: "A stone or concrete slab raised on brick or stone piers above the flue. It's a traditional look on larger chimneys and protects the crown, but it's heavier and more work to build." },
+      { type: "p", text: "Whichever cap you choose, the crown underneath it still has to be sound. A new cap on a cracked crown won't stop a leak." },
+    ],
+  },
+  {
+    heading: "Removing an Unused Chimney",
+    blocks: [
+      { type: "p", text: "Many older Calgary homes have a brick chimney that no longer serves a fireplace or furnace, because the furnace now vents through the wall. An unused chimney still needs maintenance, and a crumbling one can still leak or drop brick." },
+      { type: "p", text: "Options are to keep and repair it, cap it off so it stays dry, or take it down below the roofline so the roof can be patched over. If any appliance still vents into it, or the chimney carries load in an older house, that has to be checked first. We'll look at it and tell you which option makes sense." },
     ],
   },
 ];

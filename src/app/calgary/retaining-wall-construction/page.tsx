@@ -79,6 +79,34 @@ const retainingWallFaqs = [
       "Sometimes. If one section has moved because water built up behind it, that section can be taken down, the drainage fixed and the section rebuilt. If the whole wall leans or the timbers have rotted, rebuilding is usually the safer and cheaper long-term fix. Have it checked before it gets worse, especially if it holds up a driveway, a fence or a building.",
     ],
   },
+  {
+    uuid: "faq-retaining-10",
+    question: "How close can a retaining wall be to my house?",
+    answers: [
+      "It depends on the wall's height and what's under it. A wall shouldn't be dug in so close that the excavation undermines your foundation, and the area between the wall and the house must drain away from the house. Walls near property lines, utilities or the foundation should be checked against City rules before building. We'll recommend a position after seeing the site.",
+    ],
+  },
+  {
+    uuid: "faq-retaining-11",
+    question: "Does a 2 foot retaining wall need a footing?",
+    answers: [
+      "A low block or stone wall doesn't usually need a poured concrete footing, but it does need a proper base: a trench of compacted gravel, with the first course buried below grade. Skipping the base is the most common reason small walls lean or heave.",
+    ],
+  },
+  {
+    uuid: "faq-retaining-12",
+    question: "Can I build a retaining wall myself?",
+    answers: [
+      "A low garden wall in block is a manageable DIY project if you dig a proper base and add drainage. Taller walls, walls holding up a driveway or building, and anything near the 1.2 m permit height are better left to a contractor, and some need an engineer.",
+    ],
+  },
+  {
+    uuid: "faq-retaining-13",
+    question: "Do I need to call before digging for a retaining wall?",
+    answers: [
+      "Yes. Request a free locate through Utility Safety Partners before any digging, so buried gas, power and communication lines are marked.",
+    ],
+  },
 ];
 
 // Sections after "Planning a Retaining Wall: Slope, Drainage & Soil".
@@ -97,6 +125,49 @@ const retainingWallSections: ContentSection[] = [
         ],
       },
       { type: "p", text: "The current rules, fees and timelines are on the City's [fences and retaining walls page](https://www.calgary.ca/development/home-building/fences.html)." },
+    ],
+  },
+  {
+    heading: "Retaining Wall Types Compared",
+    blocks: [
+      { type: "table", head: ["", "Segmental block", "Natural stone / boulder", "Poured concrete", "Timber"], rows: [
+        ["Look", "Clean, uniform; many colours and textures", "Natural, rugged", "Plain unless clad in stone veneer", "Rustic"],
+        ["Drainage", "Drains through the joints", "Drains between stones", "Needs weep holes and drain behind", "Drains, but wood stays wet"],
+        ["Curves and steps", "Easy", "Easy, follows the slope", "Possible, formed on site", "Straight runs only"],
+        ["Space needed", "Moderate", "Most: wide base", "Least: thin and vertical", "Moderate"],
+        ["Lifespan in Calgary soil", "Long", "Long", "Long", "Shortest: rots"],
+        ["Best for", "Most backyards and terraces", "Natural, landscaped slopes", "Tight spaces, high loads", "Short-term or low garden edging"],
+      ] },
+    ],
+  },
+  {
+    heading: "What Keeps a Retaining Wall Standing",
+    blocks: [
+      { type: "p", text: "A retaining wall fails from behind, not from the front. These are the parts you never see once it's built, and they decide how long it lasts:" },
+      { type: "h3", title: "A compacted base below grade", text: "Every wall sits on a trench of compacted gravel, with the first course buried below the finished ground. That stops the bottom from kicking out or settling unevenly through freeze-thaw." },
+      { type: "h3", title: "Drainage behind the wall", text: "Clean drainage gravel directly behind the wall and a perforated drain pipe at the base let water escape instead of building up pressure. Filter fabric keeps soil from clogging the gravel." },
+      { type: "h3", title: "Reinforcement on taller walls", text: "Taller block walls are tied back into the slope with layers of geogrid, which turns the soil behind the wall into part of the structure. The spacing and length come from the wall design, not guesswork." },
+      { type: "h3", title: "Where the water goes next", text: "Water collected behind the wall has to drain somewhere: to daylight at the end of the wall or to a suitable outlet, never toward your house or onto a neighbour's property." },
+    ],
+  },
+  {
+    heading: "How Tall Can a Retaining Wall Be Without an Engineer?",
+    blocks: [
+      { type: "p", text: "In Calgary, walls holding back 1.2 m (4 ft) or more generally need City approval, and taller walls, walls holding up a driveway, a building or a slope above them, and stacked walls usually need an engineered design. Lower walls in an ordinary garden setting usually don't, but they still need a proper base and drainage." },
+      { type: "p", text: "If you need more height than one wall can comfortably give, two shorter terraced walls with a planting bed between them are often simpler, cheaper and better-looking than one tall wall. Walls built close together may be treated as one wall for permit purposes, so the spacing matters; see the permit rules below." },
+    ],
+  },
+  {
+    heading: "Terracing a Sloped Calgary Yard",
+    blocks: [
+      { type: "p", text: "Many Calgary lots slope toward the house, away from it, or down to a back lane. Terracing turns that slope into level, usable areas: a lawn on one level, a patio on another, garden beds in between." },
+      { type: "list", items: [
+        "**Plan the levels around how you'll use them**: a patio near the back door, play space or lawn further out.",
+        "**Build steps into the walls** so the levels connect without a separate staircase.",
+        "**Use seat-height walls** around a patio or [fire pit](/calgary/custom-fire-pits/) as built-in seating.",
+        "**Grade every level away from the house**, so terracing never sends water toward the foundation.",
+      ] },
+      { type: "p", text: "Terraced walls usually go in alongside [patios and walkways](/hardscape-contractor/), so we plan the whole slope at once." },
     ],
   },
 ];

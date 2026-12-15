@@ -43,6 +43,50 @@ const masonryRestorationSections: ContentSection[] = [
       { type: "h3", title: "Stone steps and landscape walls", text: "Loose treads, heaved steps and leaning garden walls are often a drainage or base problem. Taller walls that hold back soil are covered under [retaining wall repair and construction](/calgary/retaining-wall-construction/)." },
     ],
   },
+  {
+    heading: "Calgary Stone Masons and Bricklayers",
+    blocks: [
+      { type: "p", text: "Our crew are experienced stone masons and bricklayers, so the same people who repair your masonry can also build with it. That matters on repair work: matching an old brick pattern, rebuilding a stone wall so it looks like it was always there, or deciding when a section is better rebuilt than patched." },
+      { type: "p", text: "Besides repair, we build [stone veneer](/calgary/stone-veneer/), [fireplaces](/calgary/fireplace-installation/), [fire pits](/calgary/custom-fire-pits/), [retaining walls](/calgary/retaining-wall-construction/) and [outdoor kitchens](/outdoor-kitchen-contractor/) for homes and businesses across Calgary." },
+    ],
+  },
+  {
+    heading: "Repairing Older Calgary Brick and Mortar",
+    blocks: [
+      { type: "p", text: "Calgary's older neighbourhoods have brick and sandstone homes and commercial buildings built with softer brick and lime-based mortar. They need a different approach from modern masonry." },
+      { type: "list", items: [
+        "**Mortar softer than the brick.** Modern cement mortar is harder than old brick, so the brick cracks and spalls instead of the joint. We match the mortar's strength as well as its colour.",
+        "**Matching brick.** Older brick sizes and colours are no longer made. We source reclaimed or closely matched brick for replacements.",
+        "**Careful joint removal.** Old joints are raked out by hand or with care, so the edges of soft brick aren't chipped.",
+      ] },
+      { type: "p", text: "Our guide to [maintaining a 100-year-old chimney in Calgary](/blogs/maintaining-a-100-year-old-chimney-in-calgary/) covers the same issues on older chimneys." },
+    ],
+  },
+  {
+    heading: "Efflorescence: White Stains on Brick and Stone",
+    blocks: [
+      { type: "p", text: "Efflorescence is the white, powdery deposit that appears on brick, stone and concrete. It's salt carried to the surface by water moving through the masonry, left behind when the water dries. It isn't mould and it doesn't damage the masonry by itself." },
+      { type: "p", text: "It's a sign of water, though. Light efflorescence on new masonry often fades in the first year. Efflorescence that keeps coming back points to water getting in: a failed crown, open joints, poor drainage or a downspout soaking the wall. We find and fix the water source, then clean the masonry. Brushing it off dry first is best; washing it with lots of water can drive more salt to the surface." },
+    ],
+  },
+  {
+    heading: "What Affects the Cost of Masonry Repair in Calgary",
+    blocks: [
+      { type: "list", items: [
+        "**How much needs repointing or replacing.** Most repairs are priced by the area or number of bricks involved.",
+        "**Height and access.** Second-storey walls, chimneys and tight side yards need scaffolding or lifts.",
+        "**Matching.** Sourcing reclaimed brick or mixing a custom mortar to match takes more time than standard materials.",
+        "**The cause.** If water, a failing lintel or foundation movement is behind the damage, fixing that is part of the job.",
+      ] },
+      { type: "p", text: "We quote after an inspection, and we'll tell you which repairs are urgent and which can wait." },
+    ],
+  },
+  {
+    heading: "Commercial Masonry Repair",
+    blocks: [
+      { type: "p", text: "We repair brick, block and stone on commercial buildings, multi-family properties and storefronts in Calgary: repointing, brick replacement, lintel repairs and stone or veneer repairs at entries. We plan the work around tenants and business hours, and keep access and safety in place while we work." },
+    ],
+  },
 ];
 
 // Data FAQ khusus untuk halaman Masonry Repair

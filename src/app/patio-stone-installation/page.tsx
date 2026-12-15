@@ -9,6 +9,7 @@ import ServiceGallery from "@/components/Services/ServiceGallery";
 import WhyChooseUs from "@/components/Services/WhyChooseUs";
 import FaqSection from "@/components/Sections/FaqSection";
 import MaterialsSection from "@/components/Services/MaterialsSection";
+import type { ContentSection } from "@/components/Services/ContentSections";
 import { servicePageSchema } from "@/lib/schema";
 import { buildMetadata } from "@/lib/seo";
 
@@ -54,6 +55,34 @@ const patioStoneFaqs = [
     question: "How long does a patio stone installation typically last?",
     answers: [
       "A professionally built patio can last many years. How long depends mainly on base preparation, material quality and workmanship.",
+    ],
+  },
+  {
+    uuid: "faq-patio-7",
+    question: "How do I stop weeds growing between patio stones?",
+    answers: [
+      "Weeds grow in joints that have lost their sand. Pull the weeds, sweep out the loose joint material and refill the joints with polymeric sand, which hardens and resists weeds much better than ordinary sand. Topping up joints every few years keeps them full.",
+    ],
+  },
+  {
+    uuid: "faq-patio-8",
+    question: "Can sunken or uneven patio stones be fixed?",
+    answers: [
+      "Yes. The affected stones are lifted, the base underneath is topped up and recompacted, and the same stones are relaid and re-jointed. If large areas have sunk, the base is usually the problem, and that section may need to be rebuilt.",
+    ],
+  },
+  {
+    uuid: "faq-patio-9",
+    question: "How should I clean patio stones?",
+    answers: [
+      "Sweep regularly and wash with water and a mild patio cleaner. If you pressure wash, use a fan tip at a low angle so you don't blast the sand out of the joints, then refill any joints that have emptied.",
+    ],
+  },
+  {
+    uuid: "faq-patio-10",
+    question: "When can a patio be built in Calgary?",
+    answers: [
+      "From spring, once the ground has thawed, through to late fall before it freezes. Booking over the winter is the best way to get a spring start date.",
     ],
   },
 ];
@@ -116,10 +145,36 @@ const patioStoneOverviewItems = [
   },
 ];
 
+const patioSections: ContentSection[] = [
+  {
+    heading: "Paving Stone Patios Built for Calgary Winters",
+    blocks: [
+      { type: "p", text: "A paving stone patio is only as good as what's under it. Most sunken, heaved or wobbly patios in Calgary weren't built with enough base, or water was left to collect under them and freeze." },
+      { type: "h3", title: "Excavation and base", text: "We dig out the topsoil and organic material, then build up a compacted gravel base in layers, with a thin bedding layer on top for the stones. The base is what stops the patio settling or heaving through freeze-thaw." },
+      { type: "h3", title: "Slope and drainage", text: "Every patio is graded with a slight slope away from the house, so rain and snowmelt run off instead of soaking the base or heading for the foundation." },
+      { type: "h3", title: "Edge restraint and joints", text: "An edge restraint along the open sides keeps the stones from creeping apart. The joints are filled with polymeric sand, which hardens to lock the pavers together and helps keep weeds and ants out." },
+      { type: "p", text: "On sloped lots, a patio often needs a [retaining wall](/calgary/retaining-wall-construction/) or steps to create a level area. We plan the patio and the walls together." },
+    ],
+  },
+  {
+    heading: "Patio Design Ideas for Calgary Yards",
+    blocks: [
+      { type: "list", items: [
+        "**Two-level patio:** on a sloped yard, an upper and lower patio joined by wide stone steps, held up by a low wall that doubles as seating.",
+        "**Fire pit patio:** a round or square patio with a [custom fire pit](/calgary/custom-fire-pits/) in the middle and room for chairs all the way round.",
+        "**Outdoor kitchen patio:** a larger patio that leaves room for a built-in grill, counter and dining table. See [outdoor kitchens](/outdoor-kitchen-contractor/).",
+        "**Pavers with a flagstone border:** concrete pavers in the main area for an even surface, framed by natural flagstone for character.",
+        "**Patio and walkway together:** a path from the back door or gate that leads into the patio in the same stone, so it looks planned as one.",
+      ] },
+      { type: "p", text: "Pavers come in many sizes, colours and textures, from large-format slabs to tumbled cobble. Lighter colours stay cooler in summer sun; textured surfaces are less slippery when wet or icy." },
+    ],
+  },
+];
+
 export const metadata = buildMetadata({
-  title: "Patio Stone Installation Calgary – Pavers & Flagstone – DMG",
+  title: "Patio Stones Calgary – Paving Stone Patio Installation – DMG",
   description:
-    "Paving stone patios, pavers and flagstone installed in Calgary, from grading to finish. Request a quote or call 1-403-619-8727.",
+    "Paving stone patios, patio pavers and flagstone built in Calgary on a proper base, from design to finish. Request a quote or call 1-403-619-8727.",
   path: "/patio-stone-installation/",
   image: "/images/services/service/pation_stone/1.webp",
 });
@@ -160,6 +215,7 @@ export default function Page() {
           "We build patios across Calgary and Alberta using solid construction methods and quality materials.",
           "Planning more than a patio? Our [hardscape contractor](/hardscape-contractor/) page covers walls, walkways and full yard projects.",
         ]}
+        sections={patioSections}
       />
 
       <ProcessSteps

@@ -136,6 +136,52 @@ const outdoorKitchenSections: ContentSection[] = [
       { type: "p", text: "Planning a roof or pergola over the kitchen? A grill under a roof needs room above it, and often an outdoor-rated vent hood; follow the grill maker's instructions. A roofed structure may also need a permit from the City." },
     ],
   },
+  {
+    heading: "Popular Outdoor Kitchen Designs in Calgary",
+    blocks: [
+      { type: "h3", title: "Grill station with bar seating", text: "A straight or L-shaped counter with a built-in grill and a raised bar on the guest side, so the cook faces the people instead of a wall." },
+      { type: "h3", title: "Kitchen with a pizza oven", text: "A wood-fired [pizza oven](/calgary/custom-pizza-oven/) built into the end of the counter in the same stone, with space beside it for prep and wood storage." },
+      { type: "h3", title: "Covered kitchen under a pergola or roof", text: "Cooking out of the rain and sun stretches the season into spring and fall. It needs planning for clearances and venting above the grill." },
+      { type: "h3", title: "Kitchen beside a fire feature", text: "A [fire pit](/calgary/custom-fire-pits/) or [outdoor fireplace](/calgary/fireplace-installation/) next to the kitchen gives the space somewhere to gather once the cooking's done." },
+      { type: "h3", title: "Compact BBQ island for smaller yards", text: "A short masonry counter with a grill and a little landing space either side fits most Calgary patios and still feels built in." },
+    ],
+  },
+  {
+    heading: "Countertops and Finishes for a Calgary Outdoor Kitchen",
+    blocks: [
+      { type: "table", head: ["Countertop", "Pros", "Watch for"], rows: [
+        ["Granite", "Very durable, handles heat and frost, many colours", "Needs sealing; dark colours get hot in sun"],
+        ["Natural stone slab", "Matches stone on the base and patio", "Softer stones can stain or scratch"],
+        ["Concrete", "Custom shapes and colours, cast in place", "Needs sealing; can develop hairline cracks"],
+        ["Porcelain slab", "Stain-resistant, light, low maintenance", "Edges need care to avoid chipping"],
+      ] },
+      { type: "p", text: "Avoid tiled countertops outdoors in Calgary: water in the grout joints freezes and loosens the tiles. For the base, natural stone, [stone veneer](/calgary/stone-veneer/), brick or stucco all hold up, as long as the top sheds water away from the face." },
+    ],
+  },
+  {
+    heading: "What Affects the Cost of an Outdoor Kitchen in Calgary",
+    blocks: [
+      { type: "list", items: [
+        "**Size and layout.** A straight counter costs less than an L- or U-shape with bar seating.",
+        "**Appliances.** The grill, side burners, fridge and pizza oven are often the biggest single costs.",
+        "**Gas, power and water.** Running lines from the house, and the permits that go with them.",
+        "**Finishes.** Natural stone and granite cost more than stucco and concrete.",
+        "**Base and roof.** A new patio or a covered structure over the kitchen add to the project.",
+      ] },
+      { type: "p", text: "We quote once we've agreed a layout and you've chosen appliances, so the price reflects the kitchen you actually want." },
+    ],
+  },
+  {
+    heading: "Getting an Outdoor Kitchen Ready for Winter",
+    blocks: [
+      { type: "list", items: [
+        "Drain and shut off the water line and sink before the first frost.",
+        "Turn off the gas at the valve if you won't use the grill over winter.",
+        "Empty and unplug the outdoor fridge unless it's rated for freezing temperatures.",
+        "Cover the grill and keep snow off the counters; don't chip ice off stone with metal tools.",
+      ] },
+    ],
+  },
 ];
 
 // Komponen outdoor kitchen - section tanya-jawab baru (AEO)

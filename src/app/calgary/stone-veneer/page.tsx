@@ -72,6 +72,27 @@ const stoneVeneerFaqs = [
       "The main one is moisture getting trapped behind adhered veneer when the drainage layer or weep screed is left out. Manufactured stone can also fade slightly over many years in strong sun, and veneer costs more than vinyl or fibre cement siding. A proper installation prevents the moisture problem, and natural thin stone doesn't fade.",
     ],
   },
+  {
+    uuid: "faq-stone-veneer-9",
+    question: "How long does stone veneer last?",
+    answers: [
+      "Properly installed natural stone veneer can last as long as the house; manufactured stone also lasts for decades. When veneer fails early, it's almost always because water got trapped behind it, not because the stone wore out.",
+    ],
+  },
+  {
+    uuid: "faq-stone-veneer-10",
+    question: "Does stone veneer need to be sealed?",
+    answers: [
+      "Usually not. If you do want a sealer, for example on a light stone near a driveway that gets splashed with salt, use a breathable, penetrating masonry sealer. Film-forming sealers trap moisture and can make stone flake.",
+    ],
+  },
+  {
+    uuid: "faq-stone-veneer-11",
+    question: "Can stone veneer be installed in winter?",
+    answers: [
+      "Interior veneer can be installed year-round. Exterior veneer uses mortar that needs temperatures above freezing to cure, so outdoor work is scheduled from spring to fall, or protected and heated in cold weather.",
+    ],
+  },
 ];
 
 // Sections after the applications ("Where Can Stone Veneer Be Installed?").
@@ -115,6 +136,50 @@ const stoneVeneerSections: ContentSection[] = [
           "**Cost:** stone veneer costs more than vinyl or fibre cement siding. Many homeowners use it as a wainscot or on the entry to get the look for less.",
         ],
       },
+    ],
+  },
+  {
+    heading: "Natural vs Manufactured Stone Veneer",
+    blocks: [
+      { type: "table", head: ["", "Natural thin stone", "Manufactured (cultured) stone"], rows: [
+        ["What it is", "Real quarried stone sawn into thin pieces", "Concrete cast and coloured to look like stone"],
+        ["Look", "Natural variation; no two pieces alike", "More uniform; patterns can repeat"],
+        ["Colour over time", "Stays true; it's the stone's own colour", "Can fade slightly in strong sun over many years"],
+        ["Weight", "Heavier", "Lighter"],
+        ["Cost", "Higher", "Usually lower"],
+        ["Cutting and repairs", "Cut edges look like stone", "Cut edges can show the concrete inside"],
+      ] },
+      { type: "p", text: "Both last on Calgary homes when they're installed over a properly prepared wall with a drainage layer behind them. Our guide to [natural vs manufactured stone veneer](/blogs/natural-vs-manufactured-stone-veneer-what-s-the-difference-for-calgary-homes/) goes into more detail." },
+    ],
+  },
+  {
+    heading: "Choosing a Stone Style",
+    blocks: [
+      { type: "h3", title: "Ledgestone (stacked stone)", text: "Long, thin pieces laid in tight horizontal bands with little or no visible mortar. It's the most popular look on modern Calgary homes and fireplaces." },
+      { type: "h3", title: "Fieldstone", text: "Rounded, irregular stones with wider mortar joints. A traditional, rustic look that suits acreages, cabins and older-style homes." },
+      { type: "h3", title: "Cut stone (ashlar)", text: "Squared stones in a few set sizes, laid in a loose pattern. It looks more formal and works well on entries and columns." },
+      { type: "h3", title: "River rock", text: "Smooth, rounded stones, usually used as an accent on wainscot, columns or fire features rather than whole walls." },
+      { type: "p", text: "The mortar joint changes the look as much as the stone does. A tight, dry-stack joint reads as modern; a raked or full grout joint reads as traditional. Seeing a sample board of the stone and joint together before work starts is the best way to choose." },
+    ],
+  },
+  {
+    heading: "Stone Veneer Fireplace Surrounds",
+    blocks: [
+      { type: "p", text: "A stone veneer fireplace surround is one of the quickest ways to change a room. Veneer can usually go over existing brick or a prepared drywall surround, floor to ceiling or around the opening only, with a stone or wood mantel and a raised or flush hearth." },
+      { type: "p", text: "Around the firebox, the stone and any mantel need to keep the clearances set by the fireplace maker. See [fireplace installation and refacing](/calgary/fireplace-installation/) for full fireplace builds." },
+    ],
+  },
+  {
+    heading: "What Affects the Cost of Stone Veneer in Calgary",
+    blocks: [
+      { type: "list", items: [
+        "**Natural or manufactured stone.** Natural thin stone costs more to buy and to cut.",
+        "**Wall preparation.** Exterior walls need a moisture barrier, lath and scratch coat; existing siding may need to come off first.",
+        "**Corners, openings and height.** Outside corners use special corner pieces, and windows, doors and second-storey work all add labour.",
+        "**Joint style.** Tight dry-stack work takes longer than a grouted joint.",
+        "**Interior or exterior.** Interior walls and fireplaces need less weather protection but more care around finished rooms.",
+      ] },
+      { type: "p", text: "We quote by the wall once we've seen it and you've chosen a stone." },
     ],
   },
 ];

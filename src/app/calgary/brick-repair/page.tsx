@@ -54,6 +54,18 @@ const brickRepairSections: ContentSection[] = [
       { type: "p", text: "Brick is only part of what we fix. Stone, block and larger restoration work are covered on our [masonry repair and restoration](/calgary/masonry-repair/) page." },
     ],
   },
+  {
+    heading: "Brick Veneer Repair in Calgary",
+    blocks: [
+      { type: "p", text: "Most brick houses in Calgary are brick veneer: a single layer of brick tied to a wood or block wall behind it, with an air gap between. Veneer fails differently from solid brick walls, and it's worth knowing the signs." },
+      { type: "list", items: [
+        "**Bulging or loose sections** often mean the metal ties holding the veneer to the wall have rusted or pulled out.",
+        "**Cracks above windows and doors** usually come from a rusted or sagging steel lintel.",
+        "**Damp or stained brick low on the wall** can mean blocked weep holes, so water trapped behind the veneer can't drain out.",
+      ] },
+      { type: "p", text: "We rebuild loose sections with new ties, replace or treat lintels, clear and restore weep holes, and repoint worn joints, matching the brick and mortar so the repair blends in." },
+    ],
+  },
 ];
 
 const brickRepairFaqs = [

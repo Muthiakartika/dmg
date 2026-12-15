@@ -19,9 +19,32 @@ const foundationSections: ContentSection[] = [
     heading: "Foundation Parging in Calgary",
     blocks: [
       { type: "p", text: "Parging is the thin coat of cement-based mortar on the exposed part of a concrete or block foundation, between the ground and the siding. It protects the foundation surface from water and freeze-thaw, and gives it a finished look. In Calgary it's one of the first things to fail, because it sits right where snow, sprinklers and downspouts keep it wet." },
-      { type: "h3", title: "Signs your parging needs repair", text: "Cracks, hollow-sounding patches, pieces falling off, or bare concrete or block showing through. Peeling parging lets water reach the foundation surface, and each winter it loosens more." },
-      { type: "h3", title: "How we re-parge a foundation", text: "We remove loose and failing parging back to a sound surface, clean the wall, apply a bonding agent, and trowel on new parging in one or two coats, finished to match the rest of the house. Repairs are scheduled when temperatures are above freezing so the parging cures properly." },
       { type: "h3", title: "Parging isn't a waterproofing fix", text: "New parging protects and tidies the surface, but it won't stop a crack that's leaking into the basement or a wall that's moving. Those need crack injection, exterior waterproofing or reinforcement first, then parging over the repaired wall." },
+      { type: "p", text: "Cracked, hollow or peeling parging on its own? See [foundation parging repair](/calgary/parging/) for how we remove and replace it." },
+    ],
+  },
+  {
+    heading: "Foundation Crack Repair: Which Cracks Matter",
+    blocks: [
+      { type: "p", text: "Most poured concrete foundations crack as they cure. Thin, vertical hairline cracks that stay dry and don't grow are usually shrinkage cracks, and sealing them is mainly about keeping water out." },
+      { type: "list", items: [
+        "**Horizontal cracks** or a wall bowing inward usually mean soil pressure pushing on the wall.",
+        "**Stair-step cracks** in block foundations, or cracks that are wider at one end, point to settlement.",
+        "**Cracks that leak**, keep growing or reopen after sealing need the cause found, not just another layer of sealant.",
+      ] },
+      { type: "p", text: "If you're unsure, mark the ends of the crack with a pencil and the date, and check it again over a few weeks. A crack that has grown, or any of the signs above, is worth an assessment." },
+    ],
+  },
+  {
+    heading: "What Affects the Cost of Foundation Repair in Calgary",
+    blocks: [
+      { type: "list", items: [
+        "**The type of repair.** Sealing a shrinkage crack from inside is a small job; excavating to waterproof a wall or reinforcing a wall that has moved is much larger.",
+        "**Access.** Finished basements, decks, patios and landscaping against the wall add work on the inside or outside.",
+        "**How many cracks, and how long.** Cost scales with the length of crack or wall being repaired.",
+        "**What else needs fixing.** Grading, downspouts or a failing [retaining wall](/calgary/retaining-wall-construction/) sending water at the house should be fixed at the same time.",
+      ] },
+      { type: "p", text: "We quote after an assessment, because two cracks that look the same inside can have very different causes and repairs." },
     ],
   },
   {
@@ -34,9 +57,9 @@ const foundationSections: ContentSection[] = [
 ];
 
 export const metadata = buildMetadata({
-  title: "Foundation Repair Calgary – Cracks & Waterproofing – DMG",
+  title: "Foundation Repair Calgary – Crack Repair & Waterproofing – DMG",
   description:
-    "Foundation repair in Calgary: crack injection, waterproofing and parging. Request an assessment or call 1-403-619-8727.",
+    "Foundation crack repair in Calgary: crack injection, exterior waterproofing and reinforcement. Request an assessment or call 1-403-619-8727.",
   path: "/calgary/foundation-repair/",
   image: "/images/services/service/foundation_repair/1.webp",
 });
@@ -83,6 +106,27 @@ const foundationFaqs = [
     question: "How do you determine the appropriate foundation repair solution?",
     answers: [
       "We assess the foundation first: the type, location and severity of the damage. Then we recommend the repair that fits the cause.",
+    ],
+  },
+  {
+    uuid: "faq-foundation-7",
+    question: "Is it worth fixing a foundation crack?",
+    answers: [
+      "Usually, yes. Sealing a crack while it's small is far cheaper than dealing with water damage, mould or a crack that has kept growing. A dry, stable hairline crack may only need monitoring, but anything leaking or getting wider is worth repairing.",
+    ],
+  },
+  {
+    uuid: "faq-foundation-8",
+    question: "What is the best time of year for foundation repair in Calgary?",
+    answers: [
+      "Crack injection from inside can be done year-round. Exterior excavation, waterproofing and parging are best done from spring to fall, when the ground isn't frozen and temperatures are high enough for materials to cure.",
+    ],
+  },
+  {
+    uuid: "faq-foundation-9",
+    question: "Does home insurance cover foundation repair?",
+    answers: [
+      "Often not. Many policies exclude cracking from settlement, shrinkage or gradual wear, but may cover damage from a sudden event. Check your policy or ask your insurer before work starts.",
     ],
   },
 ];

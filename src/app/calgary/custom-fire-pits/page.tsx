@@ -9,6 +9,7 @@ import ServiceGallery from "@/components/Services/ServiceGallery";
 import WhyChooseUs from "@/components/Services/WhyChooseUs";
 import FaqSection from "@/components/Sections/FaqSection";
 import MaterialsSection from "@/components/Services/MaterialsSection";
+import type { ContentSection } from "@/components/Services/ContentSections";
 import { servicePageSchema } from "@/lib/schema";
 import { buildMetadata } from "@/lib/seo";
 
@@ -53,7 +54,7 @@ const firePitsFaqs = [
     uuid: "faq-firepit-6",
     question: "Can a fire pit be integrated into an existing outdoor area?",
     answers: [
-      "Yes. A fire pit can be built into an existing patio, seating area or other hardscape. We plan the layout so it connects with what's already there.",
+      "Yes. A fire pit can be built into an existing patio, seating area or other [hardscape](/hardscape-contractor/). We plan the layout so it connects with what's already there.",
     ],
   },
   {
@@ -160,8 +161,34 @@ const firePitsOverviewItems = [
   }
 ];
 
+const firePitSections: ContentSection[] = [
+  {
+    heading: "Fire Pit Installation in Calgary: What's Involved",
+    blocks: [
+      { type: "h3", title: "Choosing the spot", text: "Calgary's bylaw sets distances a fire pit must keep from buildings, fences and property lines, and wood-burning pits need a spark screen. We check the spot against the rules before anything is built; see the FAQ below for the details." },
+      { type: "h3", title: "A solid base", text: "A fire pit is heavy and sits through every freeze-thaw cycle, so it goes on a compacted gravel base or a concrete pad, not straight onto soil or a wood deck." },
+      { type: "h3", title: "A lining that takes the heat", text: "Wood-burning pits are lined with firebrick or a steel insert so the heat doesn't crack the outer stone or block. The outside is finished in natural stone, stone veneer or brick." },
+      { type: "h3", title: "Gas fire pits", text: "A gas fire pit needs a gas line, a gas permit and a licensed gas fitter to connect the burner. We build the masonry around it and leave access to the valve." },
+      { type: "p", text: "Mortar needs a few days to cure before the first fire, and we'll tell you how long to wait." },
+    ],
+  },
+  {
+    heading: "Fire Pit Ideas for Calgary Backyards",
+    blocks: [
+      { type: "list", items: [
+        "**Round stone fire pit on a paver patio:** the classic. Leave room for chairs all the way round.",
+        "**Square or linear gas fire pit:** a cleaner, modern look that suits contemporary homes and smaller patios.",
+        "**Fire pit with a seating wall:** a curved wall at seat height around one side, so there's always somewhere to sit.",
+        "**Sunken fire pit area:** the seating area dropped a step or two below the patio, which also cuts the wind.",
+        "**Fire pit next to an outdoor kitchen:** cook and gather in one space, finished in the same stone.",
+      ] },
+      { type: "p", text: "Weighing a fire pit against a fireplace? An [outdoor fireplace](/calgary/fireplace-installation/) handles wind and smoke better and suits covered patios; a fire pit is more social and lets people sit all the way round." },
+    ],
+  },
+];
+
 export const metadata = buildMetadata({
-  title: "Fire Pits Calgary – Custom Fire Pit Design & Install – DMG",
+  title: "Fire Pits Calgary – Custom Fire Pit Installation – DMG Masonry",
   description:
     "Custom stone and brick fire pits designed and installed in Calgary and across Alberta. Request a quote or call 1-403-619-8727.",
   path: "/calgary/custom-fire-pits/",
@@ -200,6 +227,7 @@ export default function Page() {
           "We build custom fire pits for Calgary homes in modern and rustic styles, with clean finishing from the first course to the final detail.",
           "Fire pits often sit alongside [patios](/patio-stone-installation/), seating walls and [outdoor kitchens](/outdoor-kitchen-contractor/). We use the same stone throughout, so the whole space looks designed as one.",
         ]}
+        sections={firePitSections}
       />
 
       <MaterialsSection

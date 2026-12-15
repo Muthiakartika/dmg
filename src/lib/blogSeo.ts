@@ -47,9 +47,24 @@ export const blogSeoOverrides: Record<string, BlogSeoOverride> = {
       "How to tell when mortar joints need repointing, how the work is done, and why matching the mortar to older Calgary brick matters so much.",
   },
   "parging-repair-calgary": {
-    title: "Parging Repair in Calgary: Why Foundation Parging Fails",
+    title: "What Is Parging? Why Foundation Parging Fails in Calgary",
     description:
-      "Why foundation parging cracks and peels in Calgary, when it points to a bigger foundation problem, and how it's properly removed and re-parged.",
+      "What parging is, why foundation parging cracks and peels in Calgary, when it points to a bigger problem, and how it's properly re-parged.",
+  },
+  "outdoor-fireplace-vs-fire-pit-calgary": {
+    title: "Outdoor Fireplace vs Fire Pit: Which Suits Your Calgary Yard?",
+    description:
+      "How an outdoor fireplace and a fire pit compare on smoke, wind, heat, space and Calgary's fire pit rules, wood or gas, and which one suits your backyard.",
+  },
+  "retaining-wall-ideas-calgary": {
+    title: "Retaining Wall Ideas for Sloped Calgary Yards",
+    description:
+      "Terraces, seating walls, curves, built-in steps and planters for sloped Calgary yards, plus block vs stone vs concrete and what keeps a wall standing.",
+  },
+  "foundation-cracks-calgary": {
+    title: "Foundation Crack Repair in Calgary: Which Cracks Matter",
+    description:
+      "Which foundation cracks are normal shrinkage and which point to movement, how to monitor a crack, and how each type is repaired, from injection to reinforcement.",
   },
   "signs-of-foundation-masonry-failure-causes-solutions": {
     title: "Signs Your Foundation Masonry Needs Help Right Away",

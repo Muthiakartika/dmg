@@ -150,16 +150,16 @@
     align-items: center;
   }
 
-  /* Inset the picture so the chimney top and the corners aren't clipped by the box edge. */
+  /* Inset the picture so it sits inside the box with space on every side. */
   .features-content .inner-box .wrap {
     right: 20px;
-    bottom: 0;
+    bottom: 20px;
   }
 
   .features-content .inner-box .wrap img {
     display: block;
     width: auto;
-    height: 145px;
+    height: 130px;
   }
 
   .features-content .inner-box .inner-box h3 {

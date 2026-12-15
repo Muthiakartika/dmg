@@ -2,6 +2,7 @@ import sanitizeHtml from "sanitize-html";
 
 import { blogPosts, type BlogPost } from "./blogsData";
 import { getSql, isDatabaseConfigured } from "./db";
+import { localDraftBlogs } from "./localDraftBlogs";
 import { deleteR2Assets, isR2Configured } from "./r2";
 
 export type BlogStatus = "draft" | "published";
@@ -154,10 +155,31 @@ function normalizeBlog(row: Record<string, unknown>): CmsBlog {
   };
 }
 
+// Without a database (local preview), show the built-in post plus the
+// unpublished drafts from localDraftBlogs.ts, newest first.
+function localFallbackBlogs(): CmsBlog[] {
+  const drafts: CmsBlog[] = localDraftBlogs.map((draft) => ({
+    id: `local-${draft.slug}`,
+    slug: draft.slug,
+    title: draft.title,
+    excerpt: draft.excerpt,
+    category: draft.category,
+    coverImage: draft.coverImage,
+    contentHtml: draft.contentHtml,
+    status: "published",
+    createdAt: draft.publishedAt,
+    updatedAt: draft.publishedAt,
+    publishedAt: draft.publishedAt,
+  }));
+  return [...drafts, ...blogPosts.map(legacyPostToCmsBlog)].sort((a, b) =>
+    (b.publishedAt ?? "").localeCompare(a.publishedAt ?? ""),
+  );
+}
+
 export async function getPublishedBlogs(): Promise<BlogSummary[]> {
   if (!isDatabaseConfigured()) {
-    return blogPosts.map((post) => {
-      const { contentHtml: _contentHtml, ...summary } = legacyPostToCmsBlog(post);
+    return localFallbackBlogs().map((post) => {
+      const { contentHtml: _contentHtml, ...summary } = post;
       return summary;
     });
   }
@@ -232,8 +254,7 @@ export async function getPublishedBlogsPage(
 
 export async function getPublishedBlogBySlug(slug: string) {
   if (!isDatabaseConfigured()) {
-    const post = blogPosts.find((item) => item.slug === slug);
-    return post ? legacyPostToCmsBlog(post) : null;
+    return localFallbackBlogs().find((item) => item.slug === slug) ?? null;
   }
 
   const sql = getSql();

@@ -3,6 +3,8 @@ import ContactSection from "@/components/Contact/ContactSection";
 import Footer from "@/components/Layout/Footer";
 import Navbar from "@/components/Layout/Navbar";
 import PageTitle from "@/components/Sections/PageTitle";
+import JsonLd from "@/components/UI/JsonLd";
+import { webPageSchema } from "@/lib/schema";
 import { buildMetadata } from "@/lib/seo";
 
 export const metadata = buildMetadata({
@@ -18,6 +20,8 @@ export const metadata = buildMetadata({
 export default function Page() {
   return (
     <>
+      <JsonLd data={webPageSchema({ path: "/about-us/", name: "About DMG Masonry: Calgary Masonry Contractors", type: "AboutPage" })} />
+
       <Navbar />
       <PageTitle title="About DMG Masonry: Calgary Masonry Contractors" homeText="Home" homeUrl="/" titleAsHeading />
       <AboutContent />

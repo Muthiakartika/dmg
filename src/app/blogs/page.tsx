@@ -3,6 +3,8 @@ import PageTitle from "@/components/Sections/PageTitle";
 import Footer from "@/components/Layout/Footer";
 import Navbar from "@/components/Layout/Navbar";
 import { getPublishedBlogsPage } from "@/lib/cmsBlogs";
+import JsonLd from "@/components/UI/JsonLd";
+import { webPageSchema } from "@/lib/schema";
 import { buildMetadata } from "@/lib/seo";
 
 export const metadata = buildMetadata({
@@ -27,6 +29,8 @@ export default async function BlogsPage({ searchParams }: BlogsPageProps) {
 
   return (
     <>
+      <JsonLd data={webPageSchema({ path: "/blogs/", name: "Blogs", type: "CollectionPage" })} />
+
       <Navbar />
 
       <PageTitle

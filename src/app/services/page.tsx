@@ -5,6 +5,8 @@ import PageTitle from "@/components/Sections/PageTitle";
 import ServicesGrid from "@/components/Services/ServicesGrid";
 import ArticleSections from "@/components/Services/ArticleSections";
 import type { ContentSection } from "@/components/Services/ContentSections";
+import JsonLd from "@/components/UI/JsonLd";
+import { webPageSchema } from "@/lib/schema";
 import { buildMetadata } from "@/lib/seo";
 
 // A short guide under the grid that sends each kind of job to its own page.
@@ -33,6 +35,8 @@ export const metadata = buildMetadata({
 export default function Page() {
   return (
     <>
+      <JsonLd data={webPageSchema({ path: "/services/", name: "Masonry Services in Calgary", type: "CollectionPage" })} />
+
       <Navbar />
       <PageTitle title="Masonry Services in Calgary" homeText="Home" homeUrl="/" titleAsHeading />
       <ServicesGrid description="DMG Masonry offers masonry repair, new masonry builds and outdoor living projects for homes and commercial properties in Calgary and across Alberta. Choose a service below, or call 1-403-619-8727." />

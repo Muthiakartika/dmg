@@ -2,6 +2,8 @@ import Navbar from "@/components/Layout/Navbar";
 import PageTitle from "@/components/Sections/PageTitle";
 import PrivacyPolicyContent from "@/components/Legal/PrivacyPolicyContent";
 import Footer from "@/components/Layout/Footer";
+import JsonLd from "@/components/UI/JsonLd";
+import { webPageSchema } from "@/lib/schema";
 import { buildMetadata } from "@/lib/seo";
 
 export const metadata = buildMetadata({
@@ -14,6 +16,8 @@ export const metadata = buildMetadata({
 export default function Page() {
   return (
     <>
+      <JsonLd data={webPageSchema({ path: "/privacy-policy/", name: "Privacy Policy", type: "WebPage" })} />
+
       <Navbar />
 
       <PageTitle 

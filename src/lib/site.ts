@@ -11,7 +11,9 @@ export const siteConfig = {
   name: "DMG Masonry",
   // No trailing slash here; paths are appended starting with "/".
   url: rawUrl.replace(/\/+$/, ""),
-  locale: "en_US",
+  // og:locale and schema.org inLanguage: Canadian English.
+  locale: "en_CA",
+  language: "en-CA",
   // Default social-share image (used for og:image / twitter:image) for pages
   // that do not pass their own. It is an opaque 1200x630 crop of the home hero
   // (main-banner/home/1.webp is a transparent cut-out, which Google showed as a

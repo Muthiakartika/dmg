@@ -32,6 +32,54 @@ export function breadcrumbSchema(trail: readonly Crumb[]) {
   };
 }
 
+type WebPageType = "WebPage" | "AboutPage" | "ContactPage" | "CollectionPage";
+
+interface WebPageInput {
+  /** Page path with leading and trailing slash, e.g. "/about-us/". */
+  path: string;
+  /** The page's visible heading. */
+  name: string;
+  type?: WebPageType;
+  /**
+   * Main image of the page. Set it where the visible hero is a CSS background,
+   * which Google does not count as a page image (it then picks the logo).
+   */
+  image?: string;
+}
+
+/**
+ * WebPage node for a page without its own Service or BlogPosting node, plus
+ * a Home > page breadcrumb for every page except the home page.
+ */
+export function webPageSchema({ path, name, type = "WebPage", image }: WebPageInput) {
+  const url = `${siteConfig.url}${path}`;
+  const page = {
+    "@context": "https://schema.org",
+    "@type": type,
+    "@id": `${url}#webpage`,
+    url,
+    name,
+    isPartOf: { "@id": `${siteConfig.url}/#website` },
+    about: { "@id": organizationId },
+    inLanguage: siteConfig.language,
+    ...(image
+      ? { primaryImageOfPage: { "@type": "ImageObject", url: `${siteConfig.url}${image}` } }
+      : {}),
+  };
+
+  if (path === "/") {
+    return [page];
+  }
+
+  return [
+    page,
+    breadcrumbSchema([
+      { name: "Home", path: "/" },
+      { name, path },
+    ]),
+  ];
+}
+
 /** Built from the visible question/answer text, word for word (link markup dropped). */
 export function faqPageSchema(faqs: readonly SchemaFaq[]) {
   return {
@@ -203,6 +251,8 @@ export function businessSchema() {
     "@type": "HomeAndConstructionBusiness",
     "@id": organizationId,
     name: siteConfig.name,
+    // The name on the Google Business Profile, so AI tools match the two.
+    alternateName: "D.M.G. Masonry LTD",
     url: `${siteConfig.url}/`,
     logo: `${siteConfig.url}/images/logo.webp`,
     image: `${siteConfig.url}${siteConfig.ogImage}`,

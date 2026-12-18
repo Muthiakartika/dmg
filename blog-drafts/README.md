@@ -1,5 +1,7 @@
 # DMG blog drafts (December 2026)
 
+See [existing-post-edits.md](existing-post-edits.md) for changes to posts that are already live (do those first).
+
 Each `.html` file is one post. The comment at the top has the Title, Slug,
 Category, Excerpt and a cover image suggestion for the admin form at
 `/admin/blogs/new/`. Paste everything below the comment into the editor.

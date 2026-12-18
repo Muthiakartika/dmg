@@ -71,6 +71,14 @@ export const blogSeoOverrides: Record<string, BlogSeoOverride> = {
     description:
       "From hairline cracks to shifting walls, here are the early warning signs of foundation masonry failure and the common causes and issues behind each one.",
   },
+  "stone-fireplace-in-calgary-types-costs-how-to-choose-a-builder": {
+    title: "Stone Fireplaces in Calgary: Types, Costs & Choosing a Builder",
+    description:
+      "Full masonry or stone over an existing fireplace? Wood, gas or electric, natural or manufactured stone, Calgary permits, costs and choosing a builder.",
+  },
+  "outdoor-kitchen-ideas-calgary": {
+    title: "Outdoor Kitchen Ideas for Calgary: Layouts, BBQ Islands & More",
+  },
 };
 
 export function getBlogSeoOverride(slug: string) {

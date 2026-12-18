@@ -40,13 +40,14 @@ function htmlToText(html: string) {
 
 /**
  * Questions and answers from the post's FAQ section: the h3 headings under an
- * h2 such as "Frequently asked questions", each answered by the text up to the
- * next h3. Posts without that section return none.
+ * h2 that names FAQs anywhere in it, such as "Frequently asked questions" or
+ * "Outdoor Kitchen FAQs", each answered by the text up to the next h3. Posts
+ * without that section return none.
  */
 export function blogFaqs(contentHtml: string): BlogFaq[] {
   const sections = contentHtml.split(/<h2[^>]*>/i).slice(1);
   const faqSection = sections.find((section) =>
-    /^\s*(frequently asked questions|faqs?)\b/i.test(htmlToText(section.split(/<\/h2>/i)[0])),
+    /\b(frequently asked questions|faqs?)\b/i.test(htmlToText(section.split(/<\/h2>/i)[0])),
   );
   if (!faqSection) {
     return [];
